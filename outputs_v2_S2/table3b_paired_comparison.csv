@@ -1,0 +1,3 @@
+Feature set,R² cluster label,R² continuous,ΔR² mean,ΔR² 2.5%,ΔR² 97.5%,"Folds continuous better, R² (%)",MAE cluster label,MAE continuous,ΔMAE mean,"Folds continuous better, MAE (%)",Information lost by label (%)
+FS-2,0.2454,0.3801,0.1347,0.0248,0.2214,98.0,55.4627,49.4927,5.97,100.0,35.4488
+FS-8,0.2518,0.4706,0.2188,0.089,0.3549,100.0,55.693,45.4685,10.2245,100.0,46.4956

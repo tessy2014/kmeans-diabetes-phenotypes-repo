@@ -1,0 +1,11 @@
+Predictors,Sex code,n,R² mean,R² 2.5%,R² 97.5%,MAE mean
+Cluster label from FS-2,1,235,0.1717,0.1473,0.2074,57.4598
+Cluster label from FS-2,2,207,0.3384,0.3258,0.3542,53.182
+BMI + MAP (continuous),1,235,0.3067,0.3021,0.3134,50.977
+BMI + MAP (continuous),2,207,0.474,0.4704,0.4778,47.7954
+Cluster label from FS-8,1,235,0.2371,0.2079,0.2627,55.2257
+Cluster label from FS-8,2,207,0.2834,0.2689,0.2937,56.2139
+8 clinical variables (continuous),1,235,0.4233,0.4138,0.43,46.5147
+8 clinical variables (continuous),2,207,0.5368,0.5284,0.542,44.2701
+8 clinical + sex (continuous),1,235,0.4343,0.426,0.4416,45.6753
+8 clinical + sex (continuous),2,207,0.5538,0.5455,0.5585,42.8312

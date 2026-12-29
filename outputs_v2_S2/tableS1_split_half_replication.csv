@@ -1,0 +1,3 @@
+Feature set,Mean ARI,2.5%,97.5%
+"FS-2 (BMI, MAP)",0.7651,0.5021,0.9466
+FS-8 (clinical),0.8526,0.6842,0.9819

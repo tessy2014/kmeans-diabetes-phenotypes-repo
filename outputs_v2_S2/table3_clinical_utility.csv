@@ -1,0 +1,6 @@
+Predictors,R² mean,R² 2.5%,R² 97.5%,MAE mean
+Cluster label from FS-2,0.2454,0.1215,0.3583,55.4627
+BMI + MAP (continuous),0.3801,0.2263,0.5016,49.4927
+Cluster label from FS-8,0.2518,0.1218,0.3494,55.693
+8 clinical variables (continuous),0.4706,0.3097,0.5845,45.4685
+8 clinical + sex (continuous),0.4852,0.3463,0.5987,44.3466

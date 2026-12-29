@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Continuous variables outperform reproducible explainable K-Means profiles in predicting diabetes progression"
+type: software
+authors:
+  - family-names: Badriyah
+    given-names: Tessy
+    affiliation: Politeknik Elektronika Negeri Surabaya
+    orcid: "https://orcid.org/0000-0003-1905-3797"
+  - family-names: Faradisa
+    given-names: Rosiyah
+    affiliation: Politeknik Elektronika Negeri Surabaya
+    orcid: "https://orcid.org/0000-0003-1486-7302"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/tessy2014/kmeans-diabetes-phenotypes"
+# doi: "10.5281/zenodo.XXXXXXX"   <- isi setelah DOI terbit
+keywords: [diabetes, K-Means, explainable AI, NHANES]

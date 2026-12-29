@@ -1,0 +1,4 @@
+Depth,Leaves,Fidelity (training),Fidelity (held-out)
+1,2,0.8823,0.88
+2,4,0.8999,0.8756
+3,8,0.9632,0.948
