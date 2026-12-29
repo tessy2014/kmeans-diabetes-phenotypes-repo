@@ -3,7 +3,7 @@
 Code and outputs for the manuscript *Continuous variables outperform reproducible explainable K-Means profiles in predicting diabetes progression* by **Tessy Badriyah** and **Rosiyah Faradisa**
 (Politeknik Elektronika Negeri Surabaya).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25750675.svg)](https://doi.org/10.5281/zenodo.25750675)
 
 ## Contents
 
@@ -13,9 +13,9 @@ Code and outputs for the manuscript *Continuous variables outperform reproducibl
 | `outputs_v2_S2/` | Tables (CSV) and figures (PNG, 300 dpi) produced by the notebook |
 | `requirements.txt` | Python packages |
 | `section11_paired_comparison.py` | Section 11 of the notebook as a stand-alone cell (run after section 5) |
-| `docs/TRIPOD-AI_checklist.md` (.pdf) | Supplementary Table S8: completed TRIPOD+AI checklist for the manuscript |
+| `docs/TRIPOD-AI_checklist.md` (.pdf) | Completed TRIPOD+AI checklist for the manuscript |
 
-Mapping to the manuscript (Jurnal RESTI version):
+Mapping to the manuscript:
 
 | Manuscript | File in `outputs_v2_S2/` |
 |---|---|
@@ -28,7 +28,7 @@ Mapping to the manuscript (Jurnal RESTI version):
 | Figure 3 (cross-validated R²) | `fig2_clinical_utility.png` |
 | Figure 4 (counterfactual paths) | `fig4_counterfactual.png` |
 | Figure 5 (SMD, Efron vs NHANES) | `figS2_nhanes_smd_comparison.png`, `tableS4c_smd_efron_vs_nhanes.csv` |
-| Supplementary material | `tableS1_split_half_replication.csv`, `tableS2_surrogate_fidelity.csv`, `tableS3_counterfactuals.csv`, `tableS4b_nhanes_weighted_means.csv`, `tableS5_full_model.csv`, `tableS6_performance_by_sex.csv`, `tableS7_casemix_efron_nhanes.csv`, `fig3_fs8_profile.png`; Supplementary Table S8 = `docs/TRIPOD-AI_checklist.md` |
+| Supplementary material | `tableS1_split_half_replication.csv`, `tableS2_surrogate_fidelity.csv`, `tableS3_counterfactuals.csv`, `tableS4b_nhanes_weighted_means.csv`, `tableS5_full_model.csv`, `tableS6_performance_by_sex.csv`, `tableS7_casemix_efron_nhanes.csv`, `fig3_fs8_profile.png`; TRIPOD+AI checklist = `docs/TRIPOD-AI_checklist.md` |
 
 ## Reporting
 

@@ -15,5 +15,5 @@ version: "1.0.0"
 date-released: "2026-12-28"
 license: MIT
 repository-code: "https://github.com/tessy2014/kmeans-diabetes-phenotypes"
-# doi: "10.5281/zenodo.XXXXXXX"   <- isi setelah DOI terbit
+doi: "10.5281/zenodo.25750675"
 keywords: [diabetes, K-Means, explainable AI, NHANES]
